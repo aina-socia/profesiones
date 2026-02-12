@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Las Profesiones - 职业词汇练习</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- 引入谷歌字体，让西语显示更漂亮 -->
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <h1>Las Profesiones</h1>
+        <p>看图说职业，点击卡片查看答案</p>
+    </header>
+
+    <!-- 控制按钮区域 -->
+    <div class="controls">
+        <button onclick="shuffleCards()">
+            <span>🔀</span> 随机打乱
+        </button>
+        <button onclick="resetCards()">
+            <span>🔁</span> 全部翻回
+        </button>
+    </div>
+
+    <!-- 卡片容器 -->
+    <div class="grid-container" id="cardGrid">
+        <!-- 卡片将通过 JavaScript 自动生成在这里 -->
+    </div>
+
+    <footer>
+        <p>© 2024 Clase de Español</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
